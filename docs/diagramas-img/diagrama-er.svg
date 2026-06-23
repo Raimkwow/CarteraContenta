@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="640" viewBox="0 0 1100 640">
+  <style>
+    .bg{fill:#f7f9fb}.box{fill:#fff;stroke:#243447;stroke-width:2;rx:8}.head{fill:#243447}.title{font:700 20px Arial;fill:#fff}.txt{font:15px Arial;fill:#1f2933}.small{font:13px Arial;fill:#1f2933}.rel{stroke:#2f80ed;stroke-width:3;fill:none}.label{font:14px Arial;fill:#2f80ed;font-weight:700}
+  </style>
+  <rect class="bg" width="1100" height="640"/>
+  <text x="40" y="48" font-family="Arial" font-size="28" font-weight="700" fill="#111827">Diagrama entidad-relación - CarteraContenta</text>
+
+  <rect class="box" x="420" y="95" width="260" height="210"/>
+  <rect class="head" x="420" y="95" width="260" height="45"/>
+  <text class="title" x="490" y="124">CATEGORIA</text>
+  <text class="txt" x="445" y="170">PK id : INT</text>
+  <text class="txt" x="445" y="205">nombre : VARCHAR(80) UNIQUE</text>
+  <text class="txt" x="445" y="240">tipo : ENUM('GASTO','INGRESO')</text>
+
+  <rect class="box" x="120" y="390" width="280" height="210"/>
+  <rect class="head" x="120" y="390" width="280" height="45"/>
+  <text class="title" x="220" y="419">GASTO</text>
+  <text class="txt" x="145" y="465">PK id : INT</text>
+  <text class="txt" x="145" y="495">concepto : VARCHAR(120)</text>
+  <text class="txt" x="145" y="525">importe : DECIMAL(10,2)</text>
+  <text class="txt" x="145" y="555">fecha : DATE</text>
+  <text class="txt" x="145" y="585">FK categoria_id : INT</text>
+  <text class="small" x="145" y="610">ON UPDATE CASCADE / ON DELETE RESTRICT</text>
+
+  <rect class="box" x="700" y="390" width="280" height="210"/>
+  <rect class="head" x="700" y="390" width="280" height="45"/>
+  <text class="title" x="795" y="419">INGRESO</text>
+  <text class="txt" x="725" y="465">PK id : INT</text>
+  <text class="txt" x="725" y="495">concepto : VARCHAR(120)</text>
+  <text class="txt" x="725" y="525">importe : DECIMAL(10,2)</text>
+  <text class="txt" x="725" y="555">fecha : DATE</text>
+  <text class="txt" x="725" y="585">FK categoria_id : INT</text>
+  <text class="small" x="725" y="610">ON UPDATE CASCADE / ON DELETE RESTRICT</text>
+
+  <path class="rel" d="M470 305 C390 345 330 360 260 390"/>
+  <path class="rel" d="M630 305 C710 345 770 360 840 390"/>
+  <text class="label" x="250" y="350">1 categoría clasifica N gastos</text>
+  <text class="label" x="690" y="350">1 categoría clasifica N ingresos</text>
+</svg>

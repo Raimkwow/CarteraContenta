@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="620" viewBox="0 0 1150 620">
+  <style>
+    .bg{fill:#f7f9fb}.box{fill:#fff;stroke:#243447;stroke-width:2;rx:10}.blue{fill:#eaf3ff;stroke:#2f80ed}.green{fill:#eafaf1;stroke:#27ae60}.orange{fill:#fff4e5;stroke:#f2994a}.txt{font:16px Arial;fill:#111827}.title{font:700 28px Arial;fill:#111827}.h{font:700 18px Arial;fill:#111827}.arrow{stroke:#243447;stroke-width:3;fill:none;marker-end:url(#arrow)}
+  </style>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#243447"/></marker></defs>
+  <rect class="bg" width="1150" height="620"/>
+  <text class="title" x="40" y="48">Arquitectura por capas - CarteraContenta</text>
+  <rect class="box blue" x="80" y="110" width="220" height="90"/><text class="h" x="150" y="145">Usuario</text><text class="txt" x="112" y="175">Interacción gráfica</text>
+  <rect class="box blue" x="390" y="110" width="300" height="90"/><text class="h" x="470" y="145">Vista JavaFX</text><text class="txt" x="430" y="175">FXML + CSS + controles</text>
+  <rect class="box green" x="790" y="110" width="280" height="90"/><text class="h" x="865" y="145">MainController</text><text class="txt" x="825" y="175">Eventos y validaciones</text>
+
+  <rect class="box" x="140" y="300" width="260" height="120"/><text class="h" x="205" y="335">Modelos</text><text class="txt" x="175" y="365">Categoria</text><text class="txt" x="175" y="390">Gasto</text><text class="txt" x="175" y="415">Ingreso</text>
+  <rect class="box" x="470" y="300" width="260" height="120"/><text class="h" x="555" y="335">DAOs</text><text class="txt" x="505" y="365">CategoriaDao</text><text class="txt" x="505" y="390">GastoDao</text><text class="txt" x="505" y="415">IngresoDao</text>
+  <rect class="box orange" x="800" y="300" width="240" height="120"/><text class="h" x="858" y="335">Conexión</text><text class="txt" x="842" y="365">DBConnection</text><text class="txt" x="835" y="390">JDBC + Properties</text>
+  <rect class="box orange" x="455" y="490" width="290" height="80"/><text class="h" x="555" y="525">MySQL</text><text class="txt" x="510" y="555">BD carteracontenta</text>
+
+  <path class="arrow" d="M300 155 H390"/>
+  <path class="arrow" d="M690 155 H790"/>
+  <path class="arrow" d="M930 200 V300"/>
+  <path class="arrow" d="M790 350 H730"/>
+  <path class="arrow" d="M600 420 V490"/>
+  <path class="arrow" d="M800 360 H730"/>
+  <path class="arrow" d="M400 360 H470"/>
+</svg>

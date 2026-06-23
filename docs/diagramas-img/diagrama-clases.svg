@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="820" viewBox="0 0 1300 820">
+  <style>
+    .bg{fill:#f7f9fb}.cls{fill:#fff;stroke:#243447;stroke-width:2;rx:8}.head{fill:#243447}.title{font:700 16px Arial;fill:#fff}.txt{font:12px Arial;fill:#111827}.arrow{stroke:#4b5563;stroke-width:2;fill:none;marker-end:url(#arrow)}.main{fill:#eaf3ff;stroke:#2f80ed}.dao{fill:#eafaf1;stroke:#27ae60}.db{fill:#fff4e5;stroke:#f2994a}
+  </style>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#4b5563"/></marker></defs>
+  <rect class="bg" width="1300" height="820"/>
+  <text x="40" y="48" font-family="Arial" font-size="28" font-weight="700" fill="#111827">Diagrama de clases - CarteraContenta</text>
+
+  <rect class="cls main" x="65" y="105" width="210" height="115"/><rect class="head" x="65" y="105" width="210" height="36"/><text class="title" x="153" y="128">App</text><text class="txt" x="85" y="165">+ start(Stage): void</text><text class="txt" x="85" y="192">+ main(String[]): void</text>
+
+  <rect class="cls main" x="400" y="75" width="470" height="300"/><rect class="head" x="400" y="75" width="470" height="36"/><text class="title" x="575" y="98">MainController</text><text class="txt" x="420" y="135">- categoriaDao : CategoriaDao</text><text class="txt" x="420" y="157">- gastoDao : GastoDao</text><text class="txt" x="420" y="179">- ingresoDao : IngresoDao</text><text class="txt" x="420" y="205">- handleGuardarGasto(): void</text><text class="txt" x="420" y="227">- handleFiltrarGastos(): void</text><text class="txt" x="420" y="249">- handleBorrarGasto(): void</text><text class="txt" x="420" y="271">- handleGuardarIngreso(): void</text><text class="txt" x="420" y="293">- handleFiltrarIngresos(): void</text><text class="txt" x="420" y="315">- handleBorrarIngreso(): void</text><text class="txt" x="420" y="337">- handleTestConnection(): void</text><text class="txt" x="420" y="359">- actualizarBalance(): void</text>
+
+  <rect class="cls db" x="980" y="110" width="250" height="145"/><rect class="head" x="980" y="110" width="250" height="36"/><text class="title" x="1050" y="133">DBConnection</text><text class="txt" x="1005" y="170">+ getConnection(): Connection</text><text class="txt" x="1005" y="195">+ canConnect(): boolean</text><text class="txt" x="1005" y="220">- loadProperties(): Properties</text>
+
+  <rect class="cls dao" x="140" y="405" width="280" height="145"/><rect class="head" x="140" y="405" width="280" height="36"/><text class="title" x="225" y="428">CategoriaDao</text><text class="txt" x="165" y="465">+ findAll(): List&lt;Categoria&gt;</text><text class="txt" x="165" y="490">+ findByTipo(String): List&lt;Categoria&gt;</text><text class="txt" x="165" y="515">- findBySql(...): List&lt;Categoria&gt;</text>
+
+  <rect class="cls dao" x="510" y="405" width="280" height="170"/><rect class="head" x="510" y="405" width="280" height="36"/><text class="title" x="610" y="428">GastoDao</text><text class="txt" x="535" y="462">+ save(Gasto): void</text><text class="txt" x="535" y="486">+ findAll(): List&lt;Gasto&gt;</text><text class="txt" x="535" y="510">+ findByCategoria(int): List&lt;Gasto&gt;</text><text class="txt" x="535" y="534">+ findByFiltros(...): List&lt;Gasto&gt;</text><text class="txt" x="535" y="558">+ getTotal(): BigDecimal</text><text class="txt" x="535" y="572">+ deleteById(int): void</text>
+
+  <rect class="cls dao" x="880" y="405" width="280" height="170"/><rect class="head" x="880" y="405" width="280" height="36"/><text class="title" x="975" y="428">IngresoDao</text><text class="txt" x="905" y="462">+ save(Ingreso): void</text><text class="txt" x="905" y="486">+ findAll(): List&lt;Ingreso&gt;</text><text class="txt" x="905" y="510">+ findByCategoria(int): List&lt;Ingreso&gt;</text><text class="txt" x="905" y="534">+ findByFiltros(...): List&lt;Ingreso&gt;</text><text class="txt" x="905" y="558">+ getTotal(): BigDecimal</text><text class="txt" x="905" y="572">+ deleteById(int): void</text>
+
+  <rect class="cls" x="160" y="655" width="240" height="95"/><rect class="head" x="160" y="655" width="240" height="36"/><text class="title" x="245" y="678">Categoria</text><text class="txt" x="185" y="715">- id : int</text><text class="txt" x="185" y="740">- nombre : String</text>
+  <rect class="cls" x="530" y="655" width="240" height="120"/><rect class="head" x="530" y="655" width="240" height="36"/><text class="title" x="630" y="678">Gasto</text><text class="txt" x="555" y="715">- concepto : String</text><text class="txt" x="555" y="740">- importe : BigDecimal</text><text class="txt" x="555" y="765">- categoriaId : int</text>
+  <rect class="cls" x="900" y="655" width="240" height="120"/><rect class="head" x="900" y="655" width="240" height="36"/><text class="title" x="995" y="678">Ingreso</text><text class="txt" x="925" y="715">- concepto : String</text><text class="txt" x="925" y="740">- importe : BigDecimal</text><text class="txt" x="925" y="765">- categoriaId : int</text>
+
+  <path class="arrow" d="M275 160 H400"/>
+  <path class="arrow" d="M570 375 L280 405"/>
+  <path class="arrow" d="M640 375 L650 405"/>
+  <path class="arrow" d="M735 375 L1020 405"/>
+  <path class="arrow" d="M420 470 H510"/>
+  <path class="arrow" d="M790 470 H880"/>
+  <path class="arrow" d="M280 550 V655"/>
+  <path class="arrow" d="M650 550 V655"/>
+  <path class="arrow" d="M1020 550 V655"/>
+  <path class="arrow" d="M420 430 C680 335 880 250 980 180"/>
+  <path class="arrow" d="M790 430 C880 340 930 250 980 190"/>
+  <path class="arrow" d="M1020 405 V255"/>
+</svg>

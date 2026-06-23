@@ -1,0 +1,208 @@
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-background-color: #f4f7f5;
+}
+
+.app-root {
+    -fx-background-color: #f4f7f5;
+}
+
+.content-shell {
+    -fx-background-color: #f4f7f5;
+}
+
+.label {
+    -fx-text-fill: #27312d;
+    -fx-font-size: 14px;
+}
+
+.header-box {
+    -fx-background-color: #172721;
+    -fx-border-color: #2fbf71;
+    -fx-border-width: 0 0 4px 0;
+}
+
+.title-label {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+.subtitle-label {
+    -fx-text-fill: #bdd4c8;
+    -fx-font-size: 15px;
+}
+
+.section-label {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #18241f;
+}
+
+.card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8px;
+    -fx-border-color: #d8e4dc;
+    -fx-border-radius: 8px;
+    -fx-padding: 18px;
+    -fx-effect: dropshadow(gaussian, rgba(23, 39, 33, 0.10), 12, 0.2, 0, 3);
+}
+
+.form-card {
+    -fx-border-color: #cce0d4;
+}
+
+.table-card {
+    -fx-padding: 16px;
+}
+
+.summary-card {
+    -fx-border-color: #b9d8c6;
+    -fx-padding: 22px;
+}
+
+.actions-bar,
+.table-toolbar {
+    -fx-padding: 2px 0 2px 0;
+}
+
+.button {
+    -fx-background-color: #23754b;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6px;
+    -fx-border-radius: 6px;
+    -fx-padding: 9px 16px 9px 16px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #195f3c;
+}
+
+.secondary-button {
+    -fx-background-color: #e9f0ec;
+    -fx-text-fill: #24332d;
+    -fx-border-color: #bfd2c7;
+    -fx-border-width: 1px;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #dae7df;
+}
+
+.danger-button {
+    -fx-background-color: #b53b39;
+    -fx-text-fill: #ffffff;
+}
+
+.danger-button:hover {
+    -fx-background-color: #8f2e2d;
+}
+
+.text-field,
+.combo-box,
+.date-picker {
+    -fx-background-color: #fbfdfc;
+    -fx-background-radius: 6px;
+    -fx-border-color: #cbd8d1;
+    -fx-border-radius: 6px;
+    -fx-border-width: 1px;
+}
+
+.text-field:focused,
+.combo-box:focused,
+.date-picker:focused {
+    -fx-border-color: #2fbf71;
+    -fx-effect: dropshadow(gaussian, rgba(47, 191, 113, 0.18), 8, 0.2, 0, 0);
+}
+
+.tab-pane {
+    -fx-tab-min-height: 38px;
+    -fx-background-color: transparent;
+}
+
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: transparent;
+}
+
+.tab {
+    -fx-background-color: #e4ece7;
+    -fx-background-radius: 6px 6px 0 0;
+    -fx-border-color: #d3e0d8;
+    -fx-border-width: 1px 1px 0 1px;
+}
+
+.tab:selected {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #b9d8c6;
+}
+
+.tab-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #22332b;
+}
+
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #d8e4dc;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #eff5f1;
+}
+
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent #d8e4dc #d8e4dc transparent;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #24332d;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell {
+    -fx-background-color: #ffffff;
+    -fx-border-color: transparent transparent #edf2ef transparent;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #fafcfb;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #cfeedd;
+    -fx-text-background-color: #18241f;
+}
+
+.status-label {
+    -fx-background-color: #eef5f1;
+    -fx-background-radius: 6px;
+    -fx-border-color: #d1e1d8;
+    -fx-border-radius: 6px;
+    -fx-padding: 10px 12px 10px 12px;
+    -fx-text-fill: #24332d;
+}
+
+.balance-positive {
+    -fx-text-fill: #147342;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.balance-negative {
+    -fx-text-fill: #b53b39;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.balance-total {
+    -fx-text-fill: #172721;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}

@@ -1,0 +1,28 @@
+# Maven
+target/
+*.class
+
+# Local database configuration
+config/database.properties
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+nbproject/private/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Packaged binaries
+*.jar
+*.war
+*.zip
+*.exe
