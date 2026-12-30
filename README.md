@@ -1,8 +1,19 @@
 # CarteraContenta
 
+**Español** · [English](README.en.md)
+
 CarteraContenta es una aplicación de escritorio para la gestión de gastos e ingresos personales, desarrollada como Proyecto Final de DAM con Java, JavaFX, Maven y MySQL.
 
 El objetivo del proyecto es ofrecer una herramienta sencilla para registrar movimientos económicos, clasificarlos por categorías, consultar históricos, aplicar filtros y visualizar un resumen básico de la situación financiera.
+
+![Registro e historial de gastos en CarteraContenta](docs/capturas/readme-gastos.png)
+
+<details>
+<summary>Ver el resumen económico</summary>
+
+![Resumen con ingresos, gastos y saldo](docs/capturas/readme-resumen.png)
+
+</details>
 
 ## Funcionalidades
 
